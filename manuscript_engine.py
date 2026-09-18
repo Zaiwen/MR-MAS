@@ -50,7 +50,7 @@ def execute_latex():
 class PubMed(Command):
     def __init__(self):
         super().__init__()
-        self.PubMed_eng = PubMedSearch(email="2418168449@qq.com")
+        self.PubMed_eng = PubMedSearch(email="") # your_email@example.com
         self.num_papers_per_search = 10
         self.cmd_type = "SEARCH-PubMed"
 
