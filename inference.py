@@ -7,7 +7,6 @@ import google.generativeai as genai
 TOKENS_IN = dict()
 def query_model(model_str, prompt, system_prompt, openai_api_key=None, gemini_api_key=None,  anthropic_api_key=None, tries=5, timeout=5.0, temp=None, print_cost=True, version="1.5"):
     preloaded_api = os.getenv('OPENAI_API_KEY')
-    # sk-7KmzhCTvH5a8UqCC0JuCd8i3rrYBBH9imZXlNUl3mPAkSzbw
     if openai_api_key is None and preloaded_api is not None:
         openai_api_key = preloaded_api
     if openai_api_key is None and anthropic_api_key is None:
